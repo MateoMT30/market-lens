@@ -1,12 +1,12 @@
 {
-  "fecha": "27 Nov 2026",
+  "fecha": "28 Nov 2026",
   "modo": "ensemble+cripto",
   "asignacion": [
     {
       "etf": "SHY",
       "nombre": "Efectivo (T-bills)",
       "rol": "Refugio · efectivo",
-      "pct": 48
+      "pct": 49
     },
     {
       "etf": "SPY",
@@ -27,11 +27,11 @@
       "pct": 13
     }
   ],
-  "crecimiento_pct": 52,
-  "refugio_pct": 48,
+  "crecimiento_pct": 51,
+  "refugio_pct": 49,
   "plan": [
-    "Este mes, tu cartera objetivo es: 48% SHY, 26% SPY, 13% XLE, 13% XLP.",
-    "Traducido: 52% en crecimiento y 48% en refugio; sin cripto este mes (ninguna moneda con momentum).",
+    "Este mes, tu cartera objetivo es: 49% SHY, 26% SPY, 13% XLE, 13% XLP.",
+    "Traducido: 51% en crecimiento y 49% en refugio; sin cripto este mes (ninguna moneda con momentum).",
     "Si empiezas de cero: compra esos ETF/monedas en esos porcentajes con un broker/exchange.",
     "Si ya estabas invertido: solo mueve lo necesario para acercarte a esos porcentajes (rebalanceo).",
     "No hagas nada mas hasta el proximo mes o hasta que te llegue una alerta de cambio."
@@ -45,9 +45,9 @@
     "gem": "SPY",
     "cripto": "Efectivo (T-bills)",
     "pesos": {
-      "Momentum sectores": 29,
-      "Faber tendencia": 43,
-      "Dual momentum": 29
+      "Momentum sectores": 28,
+      "Faber tendencia": 44,
+      "Dual momentum": 28
     }
   },
   "sectores_mom": [
@@ -138,10 +138,10 @@
     "XLB": 16.5,
     "SPY": 7.6,
     "EFA": 6.3,
-    "BTC-USD": -31.8,
-    "ETH-USD": -43.9,
-    "LTC-USD": -42.7,
-    "XRP-USD": -48.5,
-    "BCH-USD": -65.5
+    "BTC-USD": -32.4,
+    "ETH-USD": -44.6,
+    "LTC-USD": -43.2,
+    "XRP-USD": -49.1,
+    "BCH-USD": -65.2
   }
 }
