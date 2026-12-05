@@ -1,12 +1,12 @@
 {
-  "fecha": "04 Dec 2026",
+  "fecha": "05 Dec 2026",
   "modo": "ensemble+cripto",
   "asignacion": [
     {
       "etf": "SHY",
       "nombre": "Efectivo (T-bills)",
       "rol": "Refugio · efectivo",
-      "pct": 49
+      "pct": 50
     },
     {
       "etf": "SPY",
@@ -27,11 +27,11 @@
       "pct": 12
     }
   ],
-  "crecimiento_pct": 51,
-  "refugio_pct": 49,
+  "crecimiento_pct": 50,
+  "refugio_pct": 50,
   "plan": [
-    "Este mes, tu cartera objetivo es: 49% SHY, 26% SPY, 12% XLE, 12% XLV.",
-    "Traducido: 51% en crecimiento y 49% en refugio; sin cripto este mes (ninguna moneda con momentum).",
+    "Este mes, tu cartera objetivo es: 50% SHY, 26% SPY, 12% XLE, 12% XLV.",
+    "Traducido: 50% en crecimiento y 50% en refugio; sin cripto este mes (ninguna moneda con momentum).",
     "Si empiezas de cero: compra esos ETF/monedas en esos porcentajes con un broker/exchange.",
     "Si ya estabas invertido: solo mueve lo necesario para acercarte a esos porcentajes (rebalanceo).",
     "No hagas nada mas hasta el proximo mes o hasta que te llegue una alerta de cambio."
@@ -54,37 +54,37 @@
     {
       "tk": "XLE",
       "nombre": "Energia",
-      "mom": 25.5,
+      "mom": 25.7,
       "sel": true
     },
     {
       "tk": "XLV",
       "nombre": "Salud",
-      "mom": 21.0,
+      "mom": 21.3,
       "sel": true
     },
     {
       "tk": "XLP",
       "nombre": "Consumo basico",
-      "mom": 12.8,
+      "mom": 13.0,
       "sel": false
     },
     {
       "tk": "XLK",
       "nombre": "Tecnologia",
-      "mom": 12.6,
+      "mom": 12.2,
       "sel": false
     },
     {
       "tk": "XLB",
       "nombre": "Materiales",
-      "mom": 7.9,
+      "mom": 8.1,
       "sel": false
     },
     {
       "tk": "XLF",
       "nombre": "Financiero",
-      "mom": 7.0,
+      "mom": 6.9,
       "sel": false
     },
     {
@@ -96,13 +96,13 @@
     {
       "tk": "XLI",
       "nombre": "Industrial",
-      "mom": 4.2,
+      "mom": 4.0,
       "sel": false
     },
     {
       "tk": "XLY",
       "nombre": "Consumo discrecional",
-      "mom": -0.3,
+      "mom": -0.4,
       "sel": false
     }
   ],
@@ -127,21 +127,21 @@
     }
   },
   "momentos": {
-    "XLK": 12.6,
-    "XLF": 7.0,
-    "XLE": 25.5,
-    "XLV": 21.0,
-    "XLI": 4.2,
-    "XLP": 12.8,
-    "XLY": -0.3,
+    "XLK": 12.2,
+    "XLF": 6.9,
+    "XLE": 25.7,
+    "XLV": 21.3,
+    "XLI": 4.0,
+    "XLP": 13.0,
+    "XLY": -0.4,
     "XLU": 4.8,
-    "XLB": 7.9,
-    "SPY": 6.2,
-    "EFA": 2.5,
-    "BTC-USD": -37.9,
-    "ETH-USD": -36.7,
-    "LTC-USD": -36.0,
-    "XRP-USD": -52.9,
-    "BCH-USD": -61.8
+    "XLB": 8.1,
+    "SPY": 6.0,
+    "EFA": 2.4,
+    "BTC-USD": -45.1,
+    "ETH-USD": -46.3,
+    "LTC-USD": -46.0,
+    "XRP-USD": -55.7,
+    "BCH-USD": -69.2
   }
 }
