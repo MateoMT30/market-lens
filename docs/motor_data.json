@@ -1,5 +1,5 @@
 {
-  "fecha": "05 Dec 2026",
+  "fecha": "06 Dec 2026",
   "modo": "ensemble+cripto",
   "asignacion": [
     {
@@ -138,10 +138,10 @@
     "XLB": 8.1,
     "SPY": 6.0,
     "EFA": 2.4,
-    "BTC-USD": -45.1,
-    "ETH-USD": -46.3,
-    "LTC-USD": -46.0,
-    "XRP-USD": -55.7,
-    "BCH-USD": -69.2
+    "BTC-USD": -41.3,
+    "ETH-USD": -41.1,
+    "LTC-USD": -42.8,
+    "XRP-USD": -53.3,
+    "BCH-USD": -64.7
   }
 }
