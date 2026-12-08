@@ -54,55 +54,55 @@
     {
       "tk": "XLE",
       "nombre": "Energia",
-      "mom": 24.8,
+      "mom": 25.2,
       "sel": true
     },
     {
       "tk": "XLV",
       "nombre": "Salud",
-      "mom": 21.3,
+      "mom": 21.1,
       "sel": true
     },
     {
       "tk": "XLP",
       "nombre": "Consumo basico",
-      "mom": 12.8,
+      "mom": 12.3,
       "sel": false
     },
     {
       "tk": "XLK",
       "nombre": "Tecnologia",
-      "mom": 9.7,
+      "mom": 11.3,
       "sel": false
     },
     {
       "tk": "XLF",
       "nombre": "Financiero",
-      "mom": 6.5,
+      "mom": 6.8,
       "sel": false
     },
     {
       "tk": "XLB",
       "nombre": "Materiales",
-      "mom": 6.3,
+      "mom": 5.1,
       "sel": false
     },
     {
       "tk": "XLU",
       "nombre": "Servicios publicos",
-      "mom": 4.2,
+      "mom": 3.2,
       "sel": false
     },
     {
       "tk": "XLI",
       "nombre": "Industrial",
-      "mom": 1.7,
+      "mom": 1.6,
       "sel": false
     },
     {
       "tk": "XLY",
       "nombre": "Consumo discrecional",
-      "mom": -2.6,
+      "mom": -2.7,
       "sel": false
     }
   ],
@@ -127,21 +127,21 @@
     }
   },
   "momentos": {
-    "XLK": 9.7,
-    "XLF": 6.5,
-    "XLE": 24.8,
-    "XLV": 21.3,
-    "XLI": 1.7,
-    "XLP": 12.8,
-    "XLY": -2.6,
-    "XLU": 4.2,
-    "XLB": 6.3,
-    "SPY": 5.0,
+    "XLK": 11.3,
+    "XLF": 6.8,
+    "XLE": 25.2,
+    "XLV": 21.1,
+    "XLI": 1.6,
+    "XLP": 12.3,
+    "XLY": -2.7,
+    "XLU": 3.2,
+    "XLB": 5.1,
+    "SPY": 5.5,
     "EFA": 2.4,
-    "BTC-USD": -40.5,
-    "ETH-USD": -41.5,
+    "BTC-USD": -39.6,
+    "ETH-USD": -41.4,
     "LTC-USD": -40.8,
-    "XRP-USD": -52.4,
-    "BCH-USD": -63.6
+    "XRP-USD": -51.8,
+    "BCH-USD": -62.9
   }
 }
