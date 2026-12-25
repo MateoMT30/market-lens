@@ -1,12 +1,12 @@
 {
-  "fecha": "24 Dec 2026",
+  "fecha": "25 Dec 2026",
   "modo": "ensemble+cripto",
   "asignacion": [
     {
       "etf": "SHY",
       "nombre": "Efectivo (T-bills)",
       "rol": "Refugio · efectivo",
-      "pct": 50
+      "pct": 49
     },
     {
       "etf": "SPY",
@@ -27,11 +27,11 @@
       "pct": 12
     }
   ],
-  "crecimiento_pct": 50,
-  "refugio_pct": 50,
+  "crecimiento_pct": 51,
+  "refugio_pct": 49,
   "plan": [
-    "Este mes, tu cartera objetivo es: 50% SHY, 26% SPY, 12% XLE, 12% XLV.",
-    "Traducido: 50% en crecimiento y 50% en refugio; sin cripto este mes (ninguna moneda con momentum).",
+    "Este mes, tu cartera objetivo es: 49% SHY, 26% SPY, 12% XLE, 12% XLV.",
+    "Traducido: 51% en crecimiento y 49% en refugio; sin cripto este mes (ninguna moneda con momentum).",
     "Si empiezas de cero: compra esos ETF/monedas en esos porcentajes con un broker/exchange.",
     "Si ya estabas invertido: solo mueve lo necesario para acercarte a esos porcentajes (rebalanceo).",
     "No hagas nada mas hasta el proximo mes o hasta que te llegue una alerta de cambio."
@@ -54,7 +54,7 @@
     {
       "tk": "XLE",
       "nombre": "Energia",
-      "mom": 24.7,
+      "mom": 24.8,
       "sel": true
     },
     {
@@ -66,7 +66,7 @@
     {
       "tk": "XLK",
       "nombre": "Tecnologia",
-      "mom": 16.7,
+      "mom": 17.1,
       "sel": false
     },
     {
@@ -78,25 +78,25 @@
     {
       "tk": "XLF",
       "nombre": "Financiero",
-      "mom": 6.5,
+      "mom": 6.7,
       "sel": false
     },
     {
       "tk": "XLU",
       "nombre": "Servicios publicos",
-      "mom": 3.9,
+      "mom": 4.0,
       "sel": false
     },
     {
       "tk": "XLI",
       "nombre": "Industrial",
-      "mom": 3.6,
+      "mom": 3.7,
       "sel": false
     },
     {
       "tk": "XLB",
       "nombre": "Materiales",
-      "mom": 2.9,
+      "mom": 3.1,
       "sel": false
     },
     {
@@ -127,21 +127,21 @@
     }
   },
   "momentos": {
-    "XLK": 16.7,
-    "XLF": 6.5,
-    "XLE": 24.7,
+    "XLK": 17.1,
+    "XLF": 6.7,
+    "XLE": 24.8,
     "XLV": 19.2,
-    "XLI": 3.6,
+    "XLI": 3.7,
     "XLP": 9.7,
     "XLY": -0.9,
-    "XLU": 3.9,
-    "XLB": 2.9,
-    "SPY": 8.0,
-    "EFA": 2.0,
-    "BTC-USD": -37.0,
+    "XLU": 4.0,
+    "XLB": 3.1,
+    "SPY": 8.2,
+    "EFA": 2.1,
+    "BTC-USD": -37.2,
     "ETH-USD": -35.8,
-    "LTC-USD": -28.8,
-    "XRP-USD": -50.7,
-    "BCH-USD": -63.3
+    "LTC-USD": -29.2,
+    "XRP-USD": -50.8,
+    "BCH-USD": -63.4
   }
 }
