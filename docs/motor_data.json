@@ -1,5 +1,5 @@
 {
-  "fecha": "28 Dec 2026",
+  "fecha": "29 Dec 2026",
   "modo": "ensemble+cripto",
   "asignacion": [
     {
@@ -54,43 +54,37 @@
     {
       "tk": "XLE",
       "nombre": "Energia",
-      "mom": 25.3,
+      "mom": 26.7,
       "sel": true
     },
     {
       "tk": "XLV",
       "nombre": "Salud",
-      "mom": 19.1,
+      "mom": 19.3,
       "sel": true
     },
     {
       "tk": "XLK",
       "nombre": "Tecnologia",
-      "mom": 16.9,
+      "mom": 16.0,
       "sel": false
     },
     {
       "tk": "XLP",
       "nombre": "Consumo basico",
-      "mom": 10.1,
+      "mom": 9.9,
       "sel": false
     },
     {
       "tk": "XLF",
       "nombre": "Financiero",
-      "mom": 6.4,
+      "mom": 6.3,
       "sel": false
     },
     {
       "tk": "XLU",
       "nombre": "Servicios publicos",
-      "mom": 3.8,
-      "sel": false
-    },
-    {
-      "tk": "XLI",
-      "nombre": "Industrial",
-      "mom": 3.7,
+      "mom": 3.6,
       "sel": false
     },
     {
@@ -100,9 +94,15 @@
       "sel": false
     },
     {
+      "tk": "XLI",
+      "nombre": "Industrial",
+      "mom": 3.2,
+      "sel": false
+    },
+    {
       "tk": "XLY",
       "nombre": "Consumo discrecional",
-      "mom": -1.4,
+      "mom": -1.6,
       "sel": false
     }
   ],
@@ -127,21 +127,21 @@
     }
   },
   "momentos": {
-    "XLK": 16.9,
-    "XLF": 6.4,
-    "XLE": 25.3,
-    "XLV": 19.1,
-    "XLI": 3.7,
-    "XLP": 10.1,
-    "XLY": -1.4,
-    "XLU": 3.8,
+    "XLK": 16.0,
+    "XLF": 6.3,
+    "XLE": 26.7,
+    "XLV": 19.3,
+    "XLI": 3.2,
+    "XLP": 9.9,
+    "XLY": -1.6,
+    "XLU": 3.6,
     "XLB": 3.4,
-    "SPY": 7.9,
-    "EFA": 1.7,
-    "BTC-USD": -38.0,
-    "ETH-USD": -36.2,
-    "LTC-USD": -33.3,
-    "XRP-USD": -53.4,
-    "BCH-USD": -64.1
+    "SPY": 7.4,
+    "EFA": 1.3,
+    "BTC-USD": -39.1,
+    "ETH-USD": -37.4,
+    "LTC-USD": -33.4,
+    "XRP-USD": -54.6,
+    "BCH-USD": -64.7
   }
 }
