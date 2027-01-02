@@ -1,5 +1,5 @@
 {
-  "fecha": "01 Jan 2027",
+  "fecha": "02 Jan 2027",
   "modo": "ensemble+cripto",
   "asignacion": [
     {
@@ -138,10 +138,10 @@
     "XLB": 1.4,
     "SPY": 5.7,
     "EFA": 0.5,
-    "BTC-USD": -37.7,
-    "ETH-USD": -34.0,
-    "LTC-USD": -31.9,
-    "XRP-USD": -54.4,
-    "BCH-USD": -63.5
+    "BTC-USD": -29.9,
+    "ETH-USD": -23.7,
+    "LTC-USD": -28.2,
+    "XRP-USD": -48.2,
+    "BCH-USD": -61.3
   }
 }
